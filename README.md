@@ -1,6 +1,6 @@
-# AI Projects Portfolio
+# Kristine Nga · AI Consulting
 
-Personal portfolio site showcasing AI projects — built with HTML/CSS, no dependencies.
+Consulting site (services, selected AI work, enquiry form). Built with HTML/CSS, no dependencies.
 
 **Live site:** kristinenga.com
 
