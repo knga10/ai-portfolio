@@ -227,3 +227,6 @@
 @media (max-width: 600px) {
   .rc-suggest-inner { flex-direction: column; align-items: flex-start; }
 }
+
+/* Hero is single-column since the consulting redesign */
+.hero-ornament { display: none; }

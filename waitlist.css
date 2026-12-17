@@ -321,3 +321,6 @@
   color: var(--ink-mid);
   line-height: 1.4;
 }
+
+/* Three lab cards: avoid an empty fourth tile */
+.wl-coming-grid { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }

@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Stay in the Loop · Kristine</title>
+  <title>Newsletter · Kristine Nga</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
@@ -16,10 +16,11 @@
     <nav>
       <a href="index.html" class="nav-name">Kristine Nga</a>
       <ul class="nav-links">
-        <li><a href="index.html#projects">Projects</a></li>
+        <li><a href="index.html#services">Services</a></li>
+        <li><a href="index.html#work">Work</a></li>
         <li><a href="index.html#about">About</a></li>
-        <li><a href="waitlist.html" class="nav-link--active">Stay in the Loop</a></li>
-        <li><a href="mailto:nga.kristine@gmail.com">Contact</a></li>
+        <li><a href="resources.html">Resources</a></li>
+        <li><a href="index.html#enquire" class="nav-cta">Work with me</a></li>
       </ul>
     </nav>
   </header>
@@ -28,9 +29,9 @@
 
     <section class="wl-hero">
       <div class="wl-hero-inner">
-        <p class="hero-eyebrow">Early Access</p>
-        <h1>Be the first to try<br><em>what's being built next</em></h1>
-        <p class="wl-hero-sub">I build AI tools in the gaps between work and curiosity. Sign up to get early access to new projects before they're public — no spam, just a heads-up when something new is ready.</p>
+        <p class="hero-eyebrow">Stay in the Loop</p>
+        <h1>Practical AI notes<br><em>for GTM and ops teams</em></h1>
+        <p class="wl-hero-sub">An occasional email with new case studies, automation ideas you can steal, and upcoming Claude Community events in Canberra. No spam, just the useful stuff.</p>
       </div>
       <div class="wl-hero-ornaments">
         <div class="wl-orb wl-orb--1"></div>
@@ -41,7 +42,7 @@
     <!-- ── WHAT'S COMING ── -->
     <section class="wl-coming">
       <div class="wl-coming-inner">
-        <p class="wl-coming-label">What's in the pipeline</p>
+        <p class="wl-coming-label">What I'm building in my lab</p>
         <div class="wl-coming-grid">
 
           <div class="wl-coming-card">
@@ -70,8 +71,8 @@
     <section class="wl-form-section">
       <div class="wl-form-outer">
         <div class="wl-form-header">
-          <h2>Join the waitlist</h2>
-          <p>I'll reach out personally when something you'd enjoy is ready.</p>
+          <h2>Join the newsletter</h2>
+          <p>Tell me what you're interested in and I'll keep it relevant.</p>
         </div>
 
         <form class="wl-form" id="waitlistForm">
@@ -92,60 +93,60 @@
             <p class="wl-form-hint">Select all that apply</p>
             <div class="wl-interest-grid">
               <label class="wl-interest-option">
-                <input type="checkbox" name="interests" value="AI tools for everyday life" />
-                AI tools for everyday life
+                <input type="checkbox" name="interests" value="AI strategy" />
+                AI strategy
               </label>
               <label class="wl-interest-option">
-                <input type="checkbox" name="interests" value="Language & education apps" />
-                Language &amp; education apps
+                <input type="checkbox" name="interests" value="GTM & ops automation" />
+                GTM &amp; ops automation
               </label>
               <label class="wl-interest-option">
-                <input type="checkbox" name="interests" value="Community & local tools" />
-                Community &amp; local tools
+                <input type="checkbox" name="interests" value="Prototyping" />
+                Prototyping
               </label>
               <label class="wl-interest-option">
-                <input type="checkbox" name="interests" value="Travel & lifestyle" />
-                Travel &amp; lifestyle
+                <input type="checkbox" name="interests" value="Claude tips" />
+                Claude tips
               </label>
               <label class="wl-interest-option">
-                <input type="checkbox" name="interests" value="Productivity & work tools" />
-                Productivity &amp; work tools
+                <input type="checkbox" name="interests" value="Canberra AI events" />
+                Canberra AI events
               </label>
               <label class="wl-interest-option">
-                <input type="checkbox" name="interests" value="Sustainability" />
-                Sustainability
-              </label>
-              <label class="wl-interest-option">
-                <input type="checkbox" name="interests" value="Surprise me" />
-                Surprise me ✦
+                <input type="checkbox" name="interests" value="Early access to my projects" />
+                Early access to my projects
               </label>
             </div>
           </div>
 
           <div class="wl-form-group">
-            <label for="wl-note">Anything you'd love to see built? <span class="wl-optional">(optional)</span></label>
-            <textarea id="wl-note" name="note" rows="3" placeholder="A tool that helps me… "></textarea>
+            <label for="wl-note">What's your role, or what are you working on? <span class="wl-optional">(optional)</span></label>
+            <textarea id="wl-note" name="note" rows="3" placeholder="e.g. I run sales ops at a 50 person company"></textarea>
           </div>
 
           <div class="wl-form-footer">
-            <button type="submit" class="wl-submit-btn" id="wlSubmitBtn">Join the waitlist</button>
+            <button type="submit" class="wl-submit-btn" id="wlSubmitBtn">Subscribe</button>
             <p class="wl-form-note">No spam. Unsubscribe anytime. Your details stay private.</p>
           </div>
 
-          <div id="wlSuccess" class="wl-success" style="display:none;">
-            <span class="wl-success-mark">✦</span>
-            <p>You're on the list. I'll be in touch when something new is ready.</p>
-          </div>
-
         </form>
+
+        <div id="wlSuccess" class="wl-success" style="display:none;">
+          <span class="wl-success-mark">✦</span>
+          <p>You're subscribed. Got a project in mind already? <a href="index.html#enquire" class="inline-link">Work with me</a>.</p>
+        </div>
       </div>
     </section>
 
   </main>
 
   <footer class="site-footer">
-    <p>Built with curiosity. Deployed with care.</p>
-    <p class="footer-year">© 2026 Kristine</p>
+    <p>Kristine Nga · AI Consulting · Canberra, Australia</p>
+    <p class="footer-links">
+      <a href="waitlist.html">Newsletter</a>
+      <a href="resources.html">Resources</a>
+      <span>© 2026</span>
+    </p>
   </footer>
 
   <script>
@@ -160,7 +161,7 @@
     document.getElementById("waitlistForm").addEventListener("submit", async function(e) {
       e.preventDefault();
       const btn = document.getElementById("wlSubmitBtn");
-      btn.textContent = "Joining...";
+      btn.textContent = "Subscribing...";
       btn.disabled = true;
 
       const checked = [...document.querySelectorAll('input[name="interests"]:checked')]
@@ -185,9 +186,9 @@
         document.getElementById("waitlistForm").style.display = "none";
         document.getElementById("wlSuccess").style.display = "flex";
       } catch (err) {
-        btn.textContent = "Join the waitlist";
+        btn.textContent = "Subscribe";
         btn.disabled = false;
-        alert("Something went wrong — please try again.");
+        alert("Something went wrong, please try again.");
       }
     });
   </script>

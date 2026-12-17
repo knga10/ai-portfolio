@@ -338,14 +338,16 @@
 
   <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
   <script>
-    new QRCode(document.getElementById("qrcode"), {
-      text: "https://kristinenga.com",
-      width: 120,
-      height: 120,
-      colorDark: "#2A2520",
-      colorLight: "#F5EFE4",
-      correctLevel: QRCode.CorrectLevel.M
-    });
+    try {
+      new QRCode(document.getElementById("qrcode"), {
+        text: "https://kristinenga.com",
+        width: 120,
+        height: 120,
+        colorDark: "#2A2520",
+        colorLight: "#F5EFE4",
+        correctLevel: QRCode.CorrectLevel.M
+      });
+    } catch (err) { /* QR code is decorative; never let it block the form */ }
 
     // Same Apps Script endpoint as the waitlist; rows are tagged project: "Consulting Enquiry"
     const APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbwOAFR1REIlh8KIkbEZy-j8D8uTczqRzNnRfV1yrVGIW7D4OR-ssSMZZPvhlHtn851X/exec";

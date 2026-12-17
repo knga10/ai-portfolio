@@ -16,11 +16,11 @@
     <nav>
       <a href="index.html" class="nav-name">Kristine Nga</a>
       <ul class="nav-links">
-        <li><a href="index.html#projects">Projects</a></li>
+        <li><a href="index.html#services">Services</a></li>
+        <li><a href="index.html#work">Work</a></li>
         <li><a href="index.html#about">About</a></li>
         <li><a href="resources.html" class="nav-link--active">Resources</a></li>
-        <li><a href="waitlist.html">Stay in the Loop</a></li>
-        <li><a href="mailto:nga.kristine@gmail.com">Contact</a></li>
+        <li><a href="index.html#enquire" class="nav-cta">Work with me</a></li>
       </ul>
     </nav>
   </header>
@@ -29,9 +29,9 @@
 
     <section class="hero">
       <div class="hero-inner">
-        <p class="hero-eyebrow">Learning Resources</p>
-        <h1>Things worth reading,<br><em>watching, and building with</em></h1>
-        <p class="hero-sub">A curated collection of AI, product management, and Claude tools I keep coming back to — updated as I discover new favourites.</p>
+        <p class="hero-eyebrow">Resources</p>
+        <h1>Practical AI resources<br><em>for teams getting started</em></h1>
+        <p class="hero-sub">The guides, courses and reading I point clients to when they're figuring out where AI fits and how to build with it. Updated as I find new favourites.</p>
       </div>
       <div class="hero-ornament"></div>
     </section>
@@ -40,9 +40,9 @@
     <div class="rc-filter-bar">
       <div class="rc-filter-inner">
         <button class="rc-filter-btn rc-filter-btn--active" data-filter="all">All</button>
-        <button class="rc-filter-btn" data-filter="ai">AI</button>
-        <button class="rc-filter-btn" data-filter="pm">Product</button>
-        <button class="rc-filter-btn" data-filter="claude">Claude & API</button>
+        <button class="rc-filter-btn" data-filter="pm">AI Strategy</button>
+        <button class="rc-filter-btn" data-filter="claude">Building with Claude</button>
+        <button class="rc-filter-btn" data-filter="ai">News</button>
       </div>
     </div>
 
@@ -51,34 +51,11 @@
       <div class="rc-inner">
 
         <!-- ╔══════════════════════════════╗
-             ║  AI                          ║
-             ╚══════════════════════════════╝ -->
-        <div class="rc-group" data-category="ai">
-          <div class="rc-group-label">
-            <span class="rc-group-tag">AI</span>
-          </div>
-          <div class="rc-list">
-
-            <a href="https://https://www.rundown.ai/articles" target="_blank" rel="noopener" class="rc-card">
-              <div class="rc-card-left">
-                <span class="rc-type rc-type--article">The Rundown</span>
-                <h3 class="rc-title">The Rundown.ai Newsletter</h3>
-                <p class="rc-desc">Get the latest news and tips about AI in your inbox.</p>
-              </div>
-              <div class="rc-card-right">
-                <span class="rc-source">The Rundown</span>
-                <span class="rc-arrow">→</span>
-              </div>
-            </a>
-
-          </div>
-        </div>
-        <!-- ╔══════════════════════════════╗
              ║  PRODUCT                     ║
              ╚══════════════════════════════╝ -->
         <div class="rc-group" data-category="pm">
           <div class="rc-group-label">
-            <span class="rc-group-tag">Product</span>
+            <span class="rc-group-tag">AI Strategy</span>
           </div>
           <div class="rc-list">
 
@@ -113,7 +90,7 @@
              ╚══════════════════════════════╝ -->
         <div class="rc-group" data-category="claude">
           <div class="rc-group-label">
-            <span class="rc-group-tag">Claude &amp; API</span>
+            <span class="rc-group-tag">Building with Claude</span>
           </div>
           <div class="rc-list">
 
@@ -121,7 +98,7 @@
               <div class="rc-card-left">
                 <span class="rc-type rc-type--article">Docs</span>
                 <h3 class="rc-title">Prompt Engineering Overview</h3>
-                <p class="rc-desc">Anthropic's official guide to getting the most out of Claude — covers techniques from basic to advanced with concrete examples.</p>
+                <p class="rc-desc">Anthropic's official guide to getting the most out of Claude. Covers techniques from basic to advanced with concrete examples.</p>
               </div>
               <div class="rc-card-right">
                 <span class="rc-source">Anthropic</span>
@@ -133,7 +110,7 @@
               <div class="rc-card-left">
                 <span class="rc-type rc-type--article">Docs</span>
                 <h3 class="rc-title">Claude Models Overview</h3>
-                <p class="rc-desc">The latest Claude models, their context windows, and when to use each one — essential before starting any API project.</p>
+                <p class="rc-desc">The latest Claude models, their context windows, and when to use each one. Essential before starting any API project.</p>
               </div>
               <div class="rc-card-right">
                 <span class="rc-source">Anthropic</span>
@@ -168,6 +145,29 @@
           </div>
         </div>
 
+        <!-- ╔══════════════════════════════╗
+             ║  AI                          ║
+             ╚══════════════════════════════╝ -->
+        <div class="rc-group" data-category="ai">
+          <div class="rc-group-label">
+            <span class="rc-group-tag">News</span>
+          </div>
+          <div class="rc-list">
+
+            <a href="https://www.rundown.ai/articles" target="_blank" rel="noopener" class="rc-card">
+              <div class="rc-card-left">
+                <span class="rc-type rc-type--article">The Rundown</span>
+                <h3 class="rc-title">The Rundown.ai Newsletter</h3>
+                <p class="rc-desc">Get the latest news and tips about AI in your inbox.</p>
+              </div>
+              <div class="rc-card-right">
+                <span class="rc-source">The Rundown</span>
+                <span class="rc-arrow">→</span>
+              </div>
+            </a>
+
+          </div>
+        </div>
       </div>
     </section>
 
@@ -175,18 +175,22 @@
     <section class="rc-suggest">
       <div class="rc-suggest-inner">
         <div class="rc-suggest-text">
-          <h2>Know something I should add?</h2>
-          <p>I'm always looking for great resources to share. Send me a link and I'll check it out.</p>
+          <h2>Want help putting this into practice?</h2>
+          <p>Reading only gets you so far. If you'd like help finding where AI fits in your team, or building it, let's talk. Know a resource I should add? <a href="mailto:nga.kristine@gmail.com?subject=Resource suggestion" class="inline-link">Send it my way</a>.</p>
         </div>
-        <a href="mailto:nga.kristine@gmail.com?subject=Resource suggestion" class="rc-suggest-btn">Suggest a resource →</a>
+        <a href="index.html#enquire" class="rc-suggest-btn">Work with me →</a>
       </div>
     </section>
 
   </main>
 
   <footer class="site-footer">
-    <p>Built with curiosity. Deployed with care.</p>
-    <p class="footer-year">© 2026 Kristine Nga</p>
+    <p>Kristine Nga · AI Consulting · Canberra, Australia</p>
+    <p class="footer-links">
+      <a href="waitlist.html">Newsletter</a>
+      <a href="resources.html">Resources</a>
+      <span>© 2026</span>
+    </p>
   </footer>
 
   <script>
