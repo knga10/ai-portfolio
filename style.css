@@ -629,7 +629,6 @@ section[id] { scroll-margin-top: 80px; }
 /* Selected work tweaks */
 .projects { padding-top: 6rem; }
 .projects .project-grid { grid-template-columns: repeat(2, 1fr); }
-.projects .project-card--featured { grid-column: 1 / -1; }
 .project-links { display: flex; flex-wrap: wrap; gap: 0.25rem 1.5rem; }
 @media (max-width: 720px) {
   .projects .project-grid { grid-template-columns: 1fr; }

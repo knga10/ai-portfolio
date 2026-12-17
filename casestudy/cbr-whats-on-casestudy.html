@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CBR What's On · Case Study</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css" />
+  <link rel="stylesheet" href="case-study.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <nav>
+      <a href="../index.html" class="nav-name">Kristine Nga</a>
+      <ul class="nav-links">
+        <li><a href="../index.html#services">Services</a></li>
+        <li><a href="../index.html#work">Work</a></li>
+        <li><a href="../index.html#about">About</a></li>
+        <li><a href="../index.html#enquire" class="nav-cta">Work with me</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ═══════════════════════════════════════
+         HERO
+    ═══════════════════════════════════════ -->
+    <section class="cs-hero">
+      <div class="cs-hero-inner">
+        <a href="../index.html#work" class="cs-back">← Back to work</a>
+        <p class="hero-eyebrow">Civic Tech · Community</p>
+        <h1>CBR What's On<br><em>Canberra's happenings, as easy to browse as Eventbrite</em></h1>
+        <div class="cs-hero-meta">
+          <div class="cs-meta-item">
+            <span class="cs-meta-label">Year</span>
+            <span>2026</span>
+          </div>
+          <div class="cs-meta-item">
+            <span class="cs-meta-label">Stack</span>
+            <span>Mobile-first web app</span>
+          </div>
+          <div class="cs-meta-item">
+            <span class="cs-meta-label">Deployed via</span>
+            <span>Vercel</span>
+          </div>
+          <div class="cs-meta-item">
+            <span class="cs-meta-label">Live site</span>
+            <a href="https://cbrwhatson.vercel.app/" class="inline-link">View project →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         SECTION 1 — ORIGINAL PROMPT
+    ═══════════════════════════════════════ -->
+    <section class="cs-section cs-section--tinted">
+      <div class="cs-section-inner">
+        <div class="cs-section-label">01</div>
+        <div class="cs-section-content">
+          <h2 class="cs-section-title">The Original Prompt</h2>
+          <p class="cs-section-sub">The exact words I gave Claude to kick this off.</p>
+          <div class="cs-prompt-block">
+            <p>
+              Turn the happenings on the act.gov.au/our-canberra into a webapp that is easy to browse like Eventbrite. I want to access on iPhone and Androids. Keep a similar color scheme. This is for people living in CBR to discover what is happening in the city and their suburb so that it is more accessible and easier to find things to do. Data should be filterable by age, location, type, free/paid, when, interest, etc. Hyperlinks should also redirect like on the site. Show a prototype based on the What's On These School Holidays page before building out the full thing.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         SECTION 2 — ELI5
+    ═══════════════════════════════════════ -->
+    <section class="cs-section">
+      <div class="cs-section-inner">
+        <div class="cs-section-label">02</div>
+        <div class="cs-section-content">
+          <h2 class="cs-section-title">Explain It Like I'm 5</h2>
+          <p class="cs-section-sub">How it works, why it was built this way, and the thinking behind each decision.</p>
+
+          <div class="cs-eli5-grid">
+
+            <div class="cs-eli5-card">
+              <div class="cs-eli5-icon">⚙️</div>
+              <h3>What it does</h3>
+              <p>
+                It takes the events the ACT Government shares on Our Canberra and turns them into a feed you can actually browse. Filter by age, suburb, type, free or paid, date and interest, so finding something to do with the kids this Saturday takes seconds instead of scrolling a long newsletter. Tap an event and it takes you straight to the original listing.
+              </p>
+            </div>
+
+            <div class="cs-eli5-card">
+              <div class="cs-eli5-icon">🧱</div>
+              <h3>How it's built</h3>
+              <p>
+                Each event from the Our Canberra list becomes a structured record: title, date, location, age group, price, category and link. The app reads those records and shows them as cards, with the filters sitting on top. It's designed mobile-first, so it runs in the browser on iPhone and Android with no app store download.
+              </p>
+            </div>
+
+            <div class="cs-eli5-card">
+              <div class="cs-eli5-icon">🤔</div>
+              <h3>Why this approach</h3>
+              <p>
+                I started with one real list (the summer school holidays roundup) to test whether the filters actually help people before building the full feed. A web app instead of a native app means one build covers every phone. Keeping the Our Canberra colours makes it feel familiar and trustworthy, and linking back to the official page means event details stay accurate at the source.
+              </p>
+            </div>
+
+            <div class="cs-eli5-card">
+              <div class="cs-eli5-icon">🚀</div>
+              <h3>How it's deployed</h3>
+              <p>
+                It's hosted on Vercel at cbrwhatson.vercel.app, so updates go live within minutes of pushing a change. Anyone can open it from a link on their phone, no sign-up needed.
+              </p>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         SECTION 3 — WHAT'S NEXT
+    ═══════════════════════════════════════ -->
+    <section class="cs-section cs-section--tinted">
+      <div class="cs-section-inner">
+        <div class="cs-section-label">03</div>
+        <div class="cs-section-content">
+          <h2 class="cs-section-title">What's Next</h2>
+          <p class="cs-section-sub">Where this project could go with more time and feedback.</p>
+
+          <div class="cs-next-list">
+
+            <div class="cs-next-item">
+              <span class="cs-next-tag">Near-term</span>
+              <p>
+                Expand beyond the school holidays list to the full Our Canberra happenings feed, and add "add to calendar" and share buttons so people can save and send events.
+              </p>
+            </div>
+
+            <div class="cs-next-item">
+              <span class="cs-next-tag">Medium-term</span>
+              <p>
+                Pull new events in automatically on a schedule so listings stay fresh without manual updates, and let people save favourites and set their home suburb as a default filter.
+              </p>
+            </div>
+
+            <div class="cs-next-item">
+              <span class="cs-next-tag">Ambitious</span>
+              <p>
+                A personalised weekly digest ("what's on near you this weekend") by email or push notification, and partnering with the ACT Government so it becomes an official way to discover what's happening in Canberra.
+              </p>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         SECTION 4 — FEEDBACK
+    ═══════════════════════════════════════ -->
+    <section class="cs-section cs-section--sage">
+      <div class="cs-section-inner">
+        <div class="cs-section-label">04</div>
+        <div class="cs-section-content">
+          <h2 class="cs-section-title">Share Your Thoughts</h2>
+          <p class="cs-section-sub">Feedback, ideas, and questions are welcome — I read everything.</p>
+
+          <form class="cs-feedback-form" id="feedbackForm">
+            <div class="cs-form-row">
+              <div class="cs-form-group">
+                <label for="name">Your name</label>
+                <input type="text" id="name" name="name" placeholder="Jane Smith" />
+              </div>
+              <div class="cs-form-group">
+                <label for="email">Email <span class="cs-form-optional">(optional)</span></label>
+                <input type="email" id="email" name="email" placeholder="jane@example.com" />
+              </div>
+            </div>
+            <div class="cs-form-group">
+              <label for="reaction">What's your reaction to this project?</label>
+              <div class="cs-reaction-group">
+                <label class="cs-reaction-option">
+                  <input type="radio" name="reaction" value="Love it" /> Love it
+                </label>
+                <label class="cs-reaction-option">
+                  <input type="radio" name="reaction" value="Interesting" /> Interesting
+                </label>
+                <label class="cs-reaction-option">
+                  <input type="radio" name="reaction" value="Has potential" /> Has potential
+                </label>
+                <label class="cs-reaction-option">
+                  <input type="radio" name="reaction" value="I'd use this" /> I'd use this
+                </label>
+              </div>
+            </div>
+            <div class="cs-form-group">
+              <label for="message">Your thoughts</label>
+              <textarea id="message" name="message" rows="4" placeholder="What stood out? What would you change? What would you love to see next?"></textarea>
+            </div>
+            <div class="cs-form-footer">
+              <button type="submit" class="cs-submit-btn" id="submitBtn">Send feedback</button>
+              <p class="cs-form-note">Responses go to a private Google Sheet — no spam, ever.</p>
+            </div>
+            <div id="formSuccess" class="cs-form-success" style="display:none;">
+              Thanks for the feedback — it genuinely helps. ✦
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>Built with curiosity. Deployed with care.</p>
+    <p class="footer-year">© 2026 Kristine Nga</p>
+  </footer>
+
+  <script>
+    // ─────────────────────────────────────────
+    // GOOGLE SHEETS FORM SUBMISSION
+    // Same Apps Script endpoint used across every case study page.
+    // ─────────────────────────────────────────
+    const APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbwOAFR1REIlh8KIkbEZy-j8D8uTczqRzNnRfV1yrVGIW7D4OR-ssSMZZPvhlHtn851X/exec";
+    const PROJECT_NAME    = "CBR What's On";
+
+    document.getElementById("feedbackForm").addEventListener("submit", async function(e) {
+      e.preventDefault();
+      const btn = document.getElementById("submitBtn");
+      btn.textContent = "Sending...";
+      btn.disabled = true;
+
+      const data = {
+        project:  PROJECT_NAME,
+        name:     document.getElementById("name").value,
+        email:    document.getElementById("email").value,
+        reaction: document.querySelector('input[name="reaction"]:checked')?.value || "",
+        message:  document.getElementById("message").value,
+        date:     new Date().toLocaleString("en-AU")
+      };
+
+      try {
+        await fetch(APPS_SCRIPT_URL, {
+          method: "POST",
+          mode: "no-cors",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(data)
+        });
+        document.getElementById("feedbackForm").style.display = "none";
+        document.getElementById("formSuccess").style.display = "block";
+      } catch (err) {
+        btn.textContent = "Send feedback";
+        btn.disabled = false;
+        alert("Something went wrong — please try again.");
+      }
+    });
+  </script>
+
+</body>
+</html>
