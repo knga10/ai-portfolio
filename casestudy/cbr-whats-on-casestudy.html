@@ -41,7 +41,7 @@
           </div>
           <div class="cs-meta-item">
             <span class="cs-meta-label">Stack</span>
-            <span>Mobile-first web app</span>
+            <span>HTML · CSS · JavaScript (no build step) · PWA</span>
           </div>
           <div class="cs-meta-item">
             <span class="cs-meta-label">Deployed via</span>
@@ -89,7 +89,7 @@
               <div class="cs-eli5-icon">⚙️</div>
               <h3>What it does</h3>
               <p>
-                It takes the events the ACT Government shares on Our Canberra and turns them into a feed you can actually browse. Filter by age, suburb, type, free or paid, date and interest, so finding something to do with the kids this Saturday takes seconds instead of scrolling a long newsletter. Tap an event and it takes you straight to the original listing.
+                It turns Our CBR stories into a guide you can actually browse on your phone. Discover lists the summer school holidays events, filterable by when, age, district, type, interest, price and indoor or outdoor. Guides covers 17 more Our CBR roundups (playgrounds, markets, live music, walks, meal deals and more), each with its own filters. Heart anything to save it, add it to your calendar, share it, or tap through to the original listing.
               </p>
             </div>
 
@@ -97,7 +97,7 @@
               <div class="cs-eli5-icon">🧱</div>
               <h3>How it's built</h3>
               <p>
-                Each event from the Our Canberra list becomes a structured record: title, date, location, age group, price, category and link. The app reads those records and shows them as cards, with the filters sitting on top. It's designed mobile-first, so it runs in the browser on iPhone and Android with no app store download.
+                A static site with no build step and no dependencies: plain HTML, CSS and JavaScript. Each event and guide listing is hand-structured from the Our CBR articles into data files (title, venue, suburb, ages, price, type, interests, dates, link). The app filters that data in the browser, keeps all state in the URL so any filtered view can be shared, and saves hearts on your phone with no accounts. A service worker and manifest let it work offline and install to your home screen like an app.
               </p>
             </div>
 
@@ -105,7 +105,7 @@
               <div class="cs-eli5-icon">🤔</div>
               <h3>Why this approach</h3>
               <p>
-                I started with one real list (the summer school holidays roundup) to test whether the filters actually help people before building the full feed. A web app instead of a native app means one build covers every phone. Keeping the Our Canberra colours makes it feel familiar and trustworthy, and linking back to the official page means event details stay accurate at the source.
+                I prototyped on one real article (the summer school holidays list) before building out the rest, to check the filters actually help. Plain HTML, CSS and JavaScript keeps it fast on any phone and easy to maintain. Installing it as a web app covers iPhone and Android with one build and no app store. Where an article didn't state something (suburb, exact dates, price) it says "check the website" rather than guessing, and every listing links back to the source so details stay accurate. The purple colour scheme mirrors Our CBR so it feels familiar.
               </p>
             </div>
 
@@ -113,7 +113,7 @@
               <div class="cs-eli5-icon">🚀</div>
               <h3>How it's deployed</h3>
               <p>
-                It's hosted on Vercel at cbrwhatson.vercel.app, so updates go live within minutes of pushing a change. Anyone can open it from a link on their phone, no sign-up needed.
+                Hosted on Vercel and connected to GitHub, so every push to main goes live automatically at cbrwhatson.vercel.app. When files change, a version number is bumped so phones that installed the app pick up the update.
               </p>
             </div>
 
@@ -137,21 +137,21 @@
             <div class="cs-next-item">
               <span class="cs-next-tag">Near-term</span>
               <p>
-                Expand beyond the school holidays list to the full Our Canberra happenings feed, and add "add to calendar" and share buttons so people can save and send events.
+                Add more Our CBR stories as they're published, and switch venue photos back on once image sources are sorted.
               </p>
             </div>
 
             <div class="cs-next-item">
               <span class="cs-next-tag">Medium-term</span>
               <p>
-                Pull new events in automatically on a schedule so listings stay fresh without manual updates, and let people save favourites and set their home suburb as a default filter.
+                Use Claude to pull new Our CBR articles into structured listings automatically, so the guide stays fresh without hand-entering every event.
               </p>
             </div>
 
             <div class="cs-next-item">
               <span class="cs-next-tag">Ambitious</span>
               <p>
-                A personalised weekly digest ("what's on near you this weekend") by email or push notification, and partnering with the ACT Government so it becomes an official way to discover what's happening in Canberra.
+                Personalised alerts ("what's on near you this weekend") by suburb and interest, and working with the ACT Government so this becomes an official way to discover what's happening in Canberra.
               </p>
             </div>
 
